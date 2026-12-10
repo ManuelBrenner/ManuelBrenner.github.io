@@ -124,8 +124,8 @@ pagination:
 
 {% if post.thumbnail %}
 
-<div class="row">
-          <div class="col-sm-9">
+<div style="display: flex; gap: 1.2rem; align-items: flex-start">
+          <div style="flex: 1; min-width: 0">
 {% endif %}
         <h3>
         {% if post.redirect == blank %}
@@ -178,8 +178,8 @@ pagination:
 
 </div>
 
-  <div class="col-sm-3">
-    <img class="card-img" src="{{ post.thumbnail | relative_url }}" style="object-fit: cover; height: 90%" alt="image">
+  <div style="flex: 0 0 120px">
+    <img src="{{ post.thumbnail | relative_url }}" style="width: 120px; height: 80px; object-fit: cover; border-radius: 0.4rem" alt="" loading="lazy">
   </div>
 </div>
 {% endif %}
