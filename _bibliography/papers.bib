@@ -9,6 +9,17 @@
 % Preprints, manuscripts and upcoming work  (status = {preprint})
 % ============================================================================
 
+@article{hamid2026crosssymptom,
+  abbr = {Preprint},
+  status = {preprint},
+  title = {Cross-Symptom Interactions Fail to Predict Future Symptom States Across Four Ecological Momentary Assessment Datasets},
+  author = {Hamid, Leema and Garcia-Hernandez, Sílvia and Gruber, Marius and Siepe, Björn and Repple, Jonathan and Reif, Andreas and Brenner, Manuel},
+  journal = {PsyArXiv},
+  year = {2026},
+  html = {https://www.psyarxiv.org/preprint/ct9nw/v1},
+  note = {Do estimated symptom networks actually improve forecasts? Across four public EMA datasets, models using only each symptom's own past outperform symptom networks for 273 of 313 participants. This holds from OLS through multilevel to nonlinear state-space models, and simulations show that cross-symptom structure is hard to recover under realistic EMA conditions. The findings call for measurement designs that make cross-symptom effects identifiable, or for less ambitious inferential targets.}
+}
+
 @article{brenner2026review,
   abbr = {Preprint},
   status = {preprint},
@@ -20,25 +31,14 @@
 }
 
 @article{garciahernandez2026multitask,
-  arxiv = {2610.33926},
   abbr = {Preprint},
   status = {preprint},
   title = {Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks},
   author = {Garcia-Hernandez, Sílvia and Hamid, Leema and Brenner, Manuel},
   journal = {Under review at ICLR},
   year = {2026},
-  note = {Examines how shared computational structure emerges when one recurrent network learns a large set of cognitive tasks, and links interpretable recurrent dynamics to computational phenotypes that may help explain heterogeneity in psychiatric populations.}
-}
-
-@article{hamid2026crosssymptom,
-  html = {https://www.psyarxiv.org/preprint/ct9nw/v1},
-  abbr = {Preprint},
-  status = {preprint},
-  title = {Cross-Symptom Interactions Fail to Predict Future Symptom States Across Four Ecological Momentary Assessment Datasets},
-  author = {Hamid, Leema and Garcia-Hernandez, Sílvia and Gruber, Marius and Siepe, Björn and Repple, Jonathan and Reif, Andreas and Brenner, Manuel},
-  journal = {Under review at Nature Mental Health},
-  year = {2026},
-  note = {Across four EMA datasets, symptom-network models did not predict future symptoms better than each symptom's own history. This argues for moving from symptom-only models toward input-driven, multimodal models of individual trajectories.}
+  arxiv = {2610.33926},
+  note = {Trains hierarchical Almost-Linear RNNs jointly on 100 cognitive tasks to study when tasks transfer or interfere. Many tasks are solvable with linear dynamics on their own, but not together in one shared linear model. Hierarchical task features, task-specific use of linear regions, and task geometry give complementary measures of task similarity, which relate to task complexity, joint solvability, transfer learning and leave-one-out adaptation.}
 }
 
 @article{burkau2026rsfmri,
@@ -95,6 +95,7 @@
   author = {Brenner, Manuel and Koppe, Georgia},
   journal = {Transactions on Machine Learning Research (TMLR)},
   year = {2026},
+  html = {https://openreview.net/forum?id=qI2Vt9P9rl},
   code = {https://github.com/ManuelBrenner/Linear_Nonlinear_Memory},
   note = {Uses AL-RNNs to determine when and why nonlinear dynamics are computationally necessary in recurrent models. This gives a principled way to keep models as simple and interpretable as possible, while allowing nonlinear state dependence where the data support it.}
 }

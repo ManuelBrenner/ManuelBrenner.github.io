@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Junior Group Leader · <a href='https://www.esi-frankfurt.de/'>Ernst Strüngmann Institute (ESI)</a> & LOEWE Center DYNAMIC, Frankfurt
+subtitle: Junior Group Leader · <a href='https://www.esi-frankfurt.de/'>Ernst Strüngmann Institute (ESI)</a> & <a href='https://www.dynamic-center.net/'>LOEWE Center DYNAMIC</a>, Frankfurt
 
 profile:
   align: right
@@ -27,13 +27,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I lead an independent junior research group at the [Ernst Strüngmann Institute](https://www.esi-frankfurt.de/) and the LOEWE Center DYNAMIC, with a bridge to the Department of Psychiatry at Goethe University Frankfurt.
+I lead an independent junior research group at the [Ernst Strüngmann Institute](https://www.esi-frankfurt.de/) and the LOEWE Center [DYNAMIC](https://www.dynamic-center.net/), with a bridge to the Department of Psychiatry at Goethe University Frankfurt.
 
 My group develops **interpretable and data-efficient machine learning models for real-world time series**: EEG, fMRI, ecological momentary assessment (EMA) and behavioral sequences. At the core is **dynamical systems reconstruction**, which means learning generative models, typically recurrent neural networks, whose dynamics we can analyze mathematically. We then use them as person-specific **digital twins** to understand, simulate and eventually predict how brain and mental states evolve over time.
 
 ### research focus
 
-- **Interpretable dynamical systems reconstruction.** Models that are as simple as possible and as nonlinear as necessary, such as almost-linear RNNs ([NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/40cf27290cc2bd98a428b567ba25075c-Abstract-Conference.html), TMLR 2026).
+- **Interpretable dynamical systems reconstruction.** Models that are as simple as possible and as nonlinear as necessary, such as almost-linear RNNs ([NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/40cf27290cc2bd98a428b567ba25075c-Abstract-Conference.html), [TMLR 2026](https://openreview.net/forum?id=qI2Vt9P9rl)).
 - **Personalized and hierarchical models.** Learning individual dynamics while sharing structure across people, so we can model sparse data per person ([ICLR 2025](https://openreview.net/forum?id=Vp2OAxMs2s), [PLoS CB 2026](https://doi.org/10.1371/journal.pcbi.1014940)).
 - **Multimodal integration.** Joint generative models of heterogeneous measurements, such as EMA together with passive sensing or several neuroimaging modalities ([ICML 2024](https://proceedings.mlr.press/v235/brenner24a)).
 - **Clinical translation.** Data-driven, person-centered mental health research together with several large psychiatric consortia.
