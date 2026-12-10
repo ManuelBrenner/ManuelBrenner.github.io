@@ -7,7 +7,7 @@ first_name: Manuel
 middle_name:
 last_name: Brenner
 contact_note: >
-  Email is the best way to reach me.
+  Email is the best way to reach me:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Manuel Brenner, Junior Group Leader at the Ernst Strüngmann Institute Frankfurt. Interpretable machine learning and dynamical systems reconstruction for neuroscience and psychiatry.
 footer_text: >
