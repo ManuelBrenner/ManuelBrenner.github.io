@@ -1,14 +1,14 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - ManuelBrenner
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - DurstewitzLab/ALRNN-DSR
+  - DurstewitzLab/HierarchicalDSR
+  - DurstewitzLab/MTF
+  - DurstewitzLab/dendPLRNN
+  - DurstewitzLab/GTF-shPLRNN
+  - DurstewitzLab/CNS-2023
+  - ManuelBrenner/Hierarchical-Digital-Twins
+  - ManuelBrenner/Linear_Nonlinear_Memory

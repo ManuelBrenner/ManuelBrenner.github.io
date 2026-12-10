@@ -1,0 +1,250 @@
+---
+layout: page
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 3
+description: Career, funding, talks, supervision and teaching at a glance. For publications, see the <a href="/publications/">publications</a> page.
+_styles: >
+  .cv-section { margin: 2.5rem 0 1rem; }
+  .cv-section > h2 { font-size: 1.15rem; text-transform: uppercase; letter-spacing: .08em; color: var(--global-theme-color);
+    border-bottom: 1px solid var(--global-divider-color); padding-bottom: .4rem; margin-bottom: 1rem; }
+  .cv-muted { color: var(--global-text-color-light); }
+  .cv-chip { display: inline-block; font-size: .72rem; padding: .05rem .5rem; border-radius: 1rem; margin-left: .35rem;
+    border: 1px solid var(--global-theme-color); color: var(--global-theme-color); vertical-align: middle; white-space: nowrap; }
+  .cv-chip.solid { background: var(--global-theme-color); color: var(--global-bg-color); }
+
+  /* overview gantt */
+  .cv-gantt { margin: 1.25rem 0 .5rem; }
+  .cv-gantt-row { display: flex; align-items: center; height: 1.9rem; }
+  .cv-gantt-label { flex: 0 0 11rem; font-size: .85rem; text-align: right; padding-right: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cv-gantt-track { position: relative; flex: 1; height: 100%; border-left: 1px solid var(--global-divider-color); }
+  .cv-gantt-bar { position: absolute; top: .45rem; height: 1rem; border-radius: .5rem; background: var(--global-theme-color); opacity: .55; min-width: 6px; }
+  .cv-gantt-bar.current { opacity: 1; background: repeating-linear-gradient(90deg, var(--global-theme-color) 0 85%, transparent 100%); }
+  .cv-gantt-grid { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--global-divider-color); }
+  .cv-gantt-axis { display: flex; }
+  .cv-gantt-axis .cv-gantt-track { border-left: none; height: 1.2rem; }
+  .cv-gantt-tick { position: absolute; transform: translateX(-50%); font-size: .72rem; color: var(--global-text-color-light); }
+  @media (max-width: 576px) { .cv-gantt-label { flex-basis: 6.5rem; font-size: .75rem; } .cv-gantt-tick:nth-child(even) { display: none; } }
+
+  /* vertical timeline */
+  .cv-timeline { list-style: none; padding-left: 0; margin: 0; position: relative; }
+  .cv-timeline::before { content: ""; position: absolute; left: 8.3rem; top: .4rem; bottom: .4rem; width: 2px; background: var(--global-divider-color); }
+  .cv-timeline > li { display: flex; gap: 1.6rem; margin-bottom: 1.1rem; position: relative; }
+  .cv-timeline > li::before { content: ""; position: absolute; left: calc(8.3rem - 5px); top: .4rem; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--global-bg-color); border: 2px solid var(--global-theme-color); }
+  .cv-timeline > li.current::before { background: var(--global-theme-color); box-shadow: 0 0 0 4px color-mix(in srgb, var(--global-theme-color) 25%, transparent); }
+  .cv-date { flex: 0 0 7.4rem; text-align: right; font-size: .85rem; color: var(--global-text-color-light); padding-top: .1rem; font-variant-numeric: tabular-nums; }
+  .cv-body { flex: 1; padding-left: .4rem; }
+  .cv-body .cv-title { font-weight: 600; }
+  .cv-body .cv-org { font-size: .95rem; }
+  .cv-body .cv-detail { font-size: .88rem; color: var(--global-text-color-light); margin-top: .15rem; }
+  @media (max-width: 576px) {
+    .cv-timeline::before, .cv-timeline > li::before { display: none; }
+    .cv-timeline > li { flex-direction: column; gap: .1rem; border-left: 2px solid var(--global-divider-color); padding-left: .8rem; }
+    .cv-timeline > li.current { border-left-color: var(--global-theme-color); }
+    .cv-date { text-align: left; flex-basis: auto; }
+    .cv-body { padding-left: 0; }
+  }
+
+  /* grants as cards */
+  .cv-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .9rem; }
+  .cv-card { border: 1px solid var(--global-divider-color); border-radius: .6rem; padding: .8rem .95rem; background: var(--global-card-bg-color); }
+  .cv-card .cv-card-top { display: flex; justify-content: space-between; align-items: baseline; font-size: .8rem; color: var(--global-text-color-light); }
+  .cv-card .cv-title { font-weight: 600; margin: .25rem 0 .15rem; }
+  .cv-card .cv-topic { font-size: .88rem; font-style: italic; }
+  .cv-card .cv-detail { font-size: .82rem; color: var(--global-text-color-light); margin-top: .3rem; }
+  .cv-card .cv-amount { font-weight: 600; color: var(--global-theme-color); font-size: .85rem; margin-top: .35rem; }
+
+  /* compact rows */
+  .cv-rows { display: grid; grid-template-columns: 7.4rem 1fr auto; column-gap: 1.2rem; row-gap: .45rem; font-size: .93rem; }
+  .cv-rows .cv-date { padding-top: 0; }
+  .cv-kv { display: grid; grid-template-columns: 8rem 1fr; column-gap: 1.2rem; row-gap: .5rem; font-size: .93rem; }
+  .cv-kv dt { font-weight: 600; } .cv-kv dd { margin: 0; }
+  @media (max-width: 576px) { .cv-rows { grid-template-columns: 1fr; row-gap: .1rem; } .cv-rows > :nth-child(3n) { margin-bottom: .5rem; }
+    .cv-kv { grid-template-columns: 1fr; } .cv-kv dd { margin-bottom: .5rem; } }
+  .cv-subhead { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--global-text-color-light); margin: 1.1rem 0 .6rem; font-weight: 600; }
+---
+
+{% assign cv = site.data.cv %}
+{% assign now_year = site.time | date: '%Y' | plus: 0 %}
+{% assign now_month = site.time | date: '%m' | plus: 0 | minus: 1 %}
+{% assign now = now_month | times: 1.0 | divided_by: 12 | plus: now_year %}
+{% assign axis_start = cv.axis_start | default: 2012 %}
+{% assign axis_end = now_year | plus: 1 %}
+{% assign span = axis_end | minus: axis_start | times: 1.0 %}
+
+<!-- ===================== overview ===================== -->
+<section class="cv-section">
+  <h2>At a glance</h2>
+  <div class="cv-gantt" aria-hidden="true">
+    {% assign career_chrono = cv.career | reverse %}
+    {% for e in career_chrono %}
+      {% if e.current %}{% assign e_end = now %}{% else %}{% assign e_end = e.end %}{% endif %}
+      {% assign left = e.start | minus: axis_start | times: 100.0 | divided_by: span %}
+      {% assign width = e_end | minus: e.start | times: 100.0 | divided_by: span %}
+      <div class="cv-gantt-row">
+        <div class="cv-gantt-label" title="{{ e.role }}">{{ e.short }}</div>
+        <div class="cv-gantt-track">
+          {% for y in (axis_start..axis_end) %}{% assign m = y | modulo: 2 %}{% if m == 0 %}{% assign gx = y | minus: axis_start | times: 100.0 | divided_by: span %}<span class="cv-gantt-grid" style="left: {{ gx }}%"></span>{% endif %}{% endfor %}
+          <div class="cv-gantt-bar{% if e.current %} current{% endif %}" style="left: {{ left }}%; width: {{ width }}%" title="{{ e.role }}, {{ e.dates }}"></div>
+        </div>
+      </div>
+    {% endfor %}
+    <div class="cv-gantt-axis">
+      <div class="cv-gantt-label"></div>
+      <div class="cv-gantt-track">
+        {% for y in (axis_start..axis_end) %}{% assign m = y | modulo: 2 %}{% if m == 0 %}{% assign gx = y | minus: axis_start | times: 100.0 | divided_by: span %}<span class="cv-gantt-tick" style="left: {{ gx }}%">{{ y }}</span>{% endif %}{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== career ===================== -->
+<section class="cv-section">
+  <h2>Career & education</h2>
+  <ul class="cv-timeline">
+    {% for e in cv.career %}
+      <li class="{% if e.current %}current{% endif %}">
+        <div class="cv-date">{{ e.dates }}</div>
+        <div class="cv-body">
+          <div class="cv-title">{{ e.role }}{% if e.current %}<span class="cv-chip solid">current</span>{% endif %}</div>
+          <div class="cv-org">{{ e.org }}</div>
+          {% if e.detail %}<div class="cv-detail">{{ e.detail }}</div>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<!-- ===================== grants ===================== -->
+<section class="cv-section">
+  <h2>Grants & fellowships</h2>
+  <div class="cv-cards">
+    {% for g in cv.grants %}
+      <div class="cv-card">
+        <div class="cv-card-top"><span>{{ g.date }}</span><span class="cv-chip">{{ g.role }}</span></div>
+        <div class="cv-title">{{ g.title }}</div>
+        {% if g.topic %}<div class="cv-topic">{{ g.topic }}</div>{% endif %}
+        {% if g.note %}<div class="cv-detail">{{ g.note }}</div>{% endif %}
+        {% if cv.show_grant_amounts and g.amount %}<div class="cv-amount">{{ g.amount }}</div>{% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ===================== talks ===================== -->
+<section class="cv-section">
+  <h2>Invited & selected talks</h2>
+  <div class="cv-rows">
+    {% for t in cv.talks %}
+      <div class="cv-date">{{ t.date }}</div>
+      <div>{{ t.event }}</div>
+      <div class="cv-muted" style="font-size: .82rem">{{ t.kind }}</div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ===================== supervision ===================== -->
+<section class="cv-section">
+  <h2>Supervision</h2>
+  <div class="cv-subhead">PhD students</div>
+  <ul class="cv-timeline">
+    {% for s in cv.supervision.phd %}
+      <li class="current">
+        <div class="cv-date">{{ s.dates }}</div>
+        <div class="cv-body">
+          <div class="cv-title">{{ s.name }}</div>
+          <div class="cv-org">{{ s.topic }}</div>
+          {% if s.outcome %}<div class="cv-detail">{{ s.outcome }}</div>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+  <div class="cv-subhead">Master's students</div>
+  <ul class="cv-timeline">
+    {% for s in cv.supervision.master %}
+      <li class="current">
+        <div class="cv-date">{{ s.dates }}</div>
+        <div class="cv-body">
+          {% if cv.show_master_names %}<div class="cv-title">{{ s.name }}</div>{% endif %}
+          <div class="{% if cv.show_master_names %}cv-org{% else %}cv-title{% endif %}">{{ s.topic }}</div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+  <div class="cv-subhead">Further supervision & refereeing</div>
+  <ul class="cv-timeline">
+    {% for f in cv.supervision.further %}
+      <li>
+        <div class="cv-date"></div>
+        <div class="cv-body"><div class="cv-org">{{ f }}</div></div>
+      </li>
+    {% endfor %}
+    {% assign r = cv.supervision.referee %}
+    {% if r %}
+      <li>
+        <div class="cv-date">{{ r.year }}</div>
+        <div class="cv-body">
+          <div class="cv-org">
+            External referee for a doctoral dissertation{% if cv.show_referee_candidate %} ({{ r.candidate }}){% endif %}, {{ r.institution }}
+          </div>
+        </div>
+      </li>
+    {% endif %}
+  </ul>
+</section>
+
+<!-- ===================== teaching ===================== -->
+<section class="cv-section">
+  <h2>Teaching</h2>
+  <ul class="cv-timeline">
+    {% for t in cv.teaching %}
+      <li>
+        <div class="cv-date">{{ t.dates }}</div>
+        <div class="cv-body">
+          <div class="cv-title">{{ t.title }}</div>
+          {% if t.detail %}<div class="cv-detail">{{ t.detail }}</div>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<!-- ===================== service ===================== -->
+<section class="cv-section">
+  <h2>Reviewing & service</h2>
+  <dl class="cv-kv">
+    {% for s in cv.service %}
+      <dt>{{ s.label }}</dt>
+      <dd>{{ s.text }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+
+<!-- ===================== outreach ===================== -->
+<section class="cv-section">
+  <h2>Science communication</h2>
+  <ul class="cv-timeline">
+    {% for o in cv.outreach %}
+      <li>
+        <div class="cv-date">{{ o.dates }}</div>
+        <div class="cv-body">
+          <div class="cv-title">{{ o.title }}</div>
+          {% if o.detail %}<div class="cv-detail">{{ o.detail }}</div>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<!-- ===================== skills ===================== -->
+<section class="cv-section">
+  <h2>Skills</h2>
+  <dl class="cv-kv">
+    {% for s in cv.skills %}
+      <dt>{{ s.label }}</dt>
+      <dd>{{ s.text }}</dd>
+    {% endfor %}
+  </dl>
+</section>

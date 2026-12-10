@@ -1,189 +1,162 @@
-cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+# CV data for the custom /cv/ page (_pages/cv.html).
+# Edit entries here; the page renders them. Dates as decimal years (e.g. 2025.67 = Sep 2025) drive the overview bar.
 
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
+# ---- privacy switches -------------------------------------------------------
+show_grant_amounts: false # show funding amounts next to grants
+show_master_names: false # show names of Master's students
+show_referee_candidate: false # show the name of the dissertation candidate
 
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+# ---- overview bar -----------------------------------------------------------
+axis_start: 2012
+axis_end: 2027
 
-  sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
+career:
+  - dates: "09/2025 – present"
+    start: 2025.67
+    end: 2027
+    short: Junior Group Leader
+    role: Junior Group Leader
+    org: Ernst Strüngmann Institute (ESI) & LOEWE Center DYNAMIC, Frankfurt
+    detail: Leading an independent research group on interpretable machine learning for dynamical systems in neuroscience and psychiatry, bridging ESI with the Department of Psychiatry, Goethe University Frankfurt.
+    current: true
+  - dates: "01/2025 – 08/2025"
+    start: 2025.0
+    end: 2025.67
+    short: Postdoc
+    role: Postdoctoral Researcher
+    org: Interdisciplinary Center for Scientific Computing, Heidelberg University
+    detail: Machine Learning for Human Behavior Group, with Prof. Georgia Koppe.
+  - dates: "07/2024 – 12/2024"
+    start: 2024.5
+    end: 2025.0
+    short: AIHealth
+    role: Researcher
+    org: AIHealth Innovation Cluster Heidelberg & Mannheim
+  - dates: "11/2019 – 06/2024"
+    start: 2019.83
+    end: 2024.5
+    short: PhD
+    role: PhD in Theoretical Neuroscience
+    org: Central Institute of Mental Health Mannheim, Heidelberg University
+    detail: "Thesis: <em>Learning Interpretable Dynamical Systems Models from Multimodal Empirical Time Series</em>. Supervised by Prof. Daniel Durstewitz. Final grade 1.0 (magna cum laude)."
+  - dates: "09/2012 – 07/2018"
+    start: 2012.67
+    end: 2018.5
+    short: B.Sc. & M.Sc. Physics
+    role: B.Sc. and M.Sc. in Physics
+    org: Heidelberg University
+    detail: Focus on theoretical particle physics and quantum physics.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+grants:
+  - date: "01/2026"
+    title: DYNAMIC Minigrant
+    topic: Personalized Analysis of Neurobiological Changes Throughout the Treatment of Chronic Depression
+    role: Co-PI
+    note: with Marius Gruber
+    amount: "≈ 18 000 €"
+  - date: "07/2025"
+    title: Young Marsilius Fellowship
+    topic: Research & Science Communication
+    role: Fellow
+    note: selected from a competitive pool
+    amount: "5 000 €"
+  - date: "04/2024 – 12/2024"
+    title: AI Health Bridge Funding Grant
+    topic: Independent funding for collaborative AI projects across clinical and research institutions
+    role: PI
+    amount: "≈ 56 700 €"
+  - date: "11/2026"
+    title: Von Behring-Röntgen-Stiftung
+    topic: Immunometabolic mechanisms of energy-related motor symptoms in depression
+    role: Co-applicant
+    note: co-supervision of a PhD student with Prof. Woo Ri Chae (PI); co-wrote the methods section
+    amount: "≈ 240 000 € (total project)"
+  - date: "07/2026"
+    title: Emerging Fields Proposal MIND, Goethe University Frankfurt
+    topic: 15-PI consortium with Christian Fiebach, Chris Kell et al.
+    role: Co-applicant
+    note: funding allocated to early-career researcher projects
+    amount: "≈ 50 000 € (total)"
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
+talks:
+  - date: "02.11.2026"
+    event: Wellcome Project Future-D
+  - date: "21.10.2026"
+    event: Frontier Series 2026, Translational Neurocognitive Technologies
+  - date: "29.09.2026"
+    event: "Bernstein Workshop, “Sequence Learning in Recurrent Neural Networks”"
+  - date: "03.09.2026"
+    event: Indo-German Workshop on Green AI for Healthcare and Mental Wellness, IIT New Delhi
+  - date: "08.07.2026"
+    event: Colab Meeting, Psychologie Frankfurt
+  - date: "05.06.2026"
+    event: Psychologie und Gehirn (PuG), Heidelberg
+    kind: Symposium talk
+  - date: "21.05.2026"
+    event: rmn2 9th Biennial Meeting
+    kind: Symposium talk
+  - date: "22.04.2026"
+    event: Frankfurt Institute for Advanced Studies (FIAS)
+    kind: Invited talk
+  - date: "16.12.2025"
+    event: Heidelberg Future Leaders Forum
+    kind: Selected talk
+  - date: "27.06.2025"
+    event: Dynamics Days, Thessaloniki
+    kind: Symposium talk
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+supervision:
+  phd:
+    - name: Sílvia Garcia Hernandez
+      dates: "10/2025 – present"
+      topic: Multitask interactions in recurrent dynamics across 100 cognitive tasks
+      outcome: Co-authored preprint (under review at ICLR); presented at rmn, CNS and the Bernstein Conference
+    - name: Leema Hamid
+      dates: "10/2025 – present"
+      topic: Cross-symptom interactions in EMA data
+      outcome: Co-authored preprint (under review); presented at ECNP 2026 and rmn
+  master:
+    - name: Talha Bhatti
+      dates: "08/2026 – present"
+      topic: Dynamical systems reconstruction of EEG data
+    - name: Yvette Werner
+      dates: "10/2026 – present"
+      topic: Nonstationary RNNs for change point detection
+  further:
+    - Supervised 15+ bachelor's and master's students under Prof. Daniel Durstewitz and Prof. Georgia Koppe.
+  referee:
+    year: 2025
+    candidate: Noah Jones
+    institution: Massachusetts Institute of Technology (MIT)
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+teaching:
+  - dates: "2025"
+    title: Seminar Organizer, <em>AI Safety</em>
+    detail: First undergraduate/graduate seminar on AI Safety at my institution.
+  - dates: "2020 – 2024"
+    title: Head Teaching Assistant, with Prof. Daniel Durstewitz
+    detail: Designed and graded exercise sheets and coding projects. Taught tutorials in Computational Statistics, Time Series Analysis & Recurrent Neural Networks, Dynamical Systems Theory in Machine Learning, and Machine Learning for Real-world Problems.
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+service:
+  - label: Reviewer
+    text: NeurIPS (2023, 2025, 2026), ICLR (2024, 2025, 2026), ICML (2022, 2024), PRX Intelligence, PLOS Computational Biology, Psychological Medicine
+  - label: Organizer
+    text: Tutorial at CNS 2023 (<a href="https://github.com/DurstewitzLab/CNS-2023">materials</a>) · Workshop at the Bernstein Conference 2025
+  - label: Presentations
+    text: Bernstein 2021, neuromatch 3.0, Computational Psychiatry 2025, Bernstein 2026
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+outreach:
+  - dates: since 2019
+    title: Writer on <a href="https://medium.com/@manuel-brenner">Medium</a> & Towards Data Science
+    detail: 80+ articles on machine learning, AI, neuroscience and physics; up to 15,000+ monthly views and 4,000+ followers.
+  - dates: since 2020
+    title: Host of the <em>Transformative Ideas</em> podcast
+    detail: 30+ long-form conversations on AI, neuroscience, climate change and more.
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+skills:
+  - label: Languages
+    text: German (native), English (proficient), French (advanced), Hindi (basic)
+  - label: Programming
+    text: Python (advanced), Julia (basic), Matlab (basic), LaTeX (advanced)
+  - label: Creative
+    text: Music producer (Ease and Composure), jazz bassist (trio triolog.), author (<em>Two Souls</em>)

@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+title: code
+description: Code for our papers, released on my GitHub and on the public accounts of the <a href="https://github.com/DurstewitzLab">Durstewitz Lab</a> and the <a href="https://github.com/humml-lab">HUMML Lab</a>.
 nav: true
 nav_order: 4
 ---
