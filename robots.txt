@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://manuelbrenner.github.io/sitemap.xml
